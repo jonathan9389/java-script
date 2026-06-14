@@ -3,9 +3,56 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Rock Paper Scissors</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
+
 <body>
-   <script src="script.js"></script>
+    <main class="game">
+
+        <header>
+            <h1>Rock Paper Scissors</h1>
+        </header>
+
+        <section class="scoreboard">
+            <p>
+                Human Score:
+                <span id="human-score">0</span>
+            </p>
+
+            <p>
+                Computer Score:
+                <span id="computer-score">0</span>
+            </p>
+        </section>
+
+        <section class="choices">
+            <h2>Choose an option</h2>
+
+            <button class="choice-btn" data-choice="rock">
+                👊
+            </button>
+
+            <button class="choice-btn" data-choice="paper">
+                ✋
+            </button>
+
+            <button class="choice-btn" data-choice="scissors">
+                ✌️
+            </button>
+        </section>
+
+        <section class="result">
+            <p id="output" data-original="Make your choice!">Make your choice!</p>
+            <p id="final-result"></p>
+        </section>
+
+        <section class="restart-btn">
+
+        </section>
+
+    </main>
 </body>
 </html>
